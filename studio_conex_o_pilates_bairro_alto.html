@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Conexão Pilates | Movimento Consciente no Bairro Alto - Curitiba</title>
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Lora (Serif) & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            linen: '#FAF8F5',
+            sand: '#F2EDE6',
+            sage: {
+              DEFAULT: '#2E4A3E',
+              light: '#4A6B5C',
+              tint: '#E8EFEA',
+            },
+            terracotta: {
+              DEFAULT: '#C67B63',
+              dark: '#B0664F',
+              tint: '#F9EFEA',
+            },
+            charcoal: '#242926',
+            muted: '#5A635E',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D5CEC4;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2E4A3E;
+    }
+  </style>
+</head>
+<body class="bg-linen text-charcoal font-sans antialiased selection:bg-sage selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- 1. HEADER FIXO TRANSLÚCIDO                                            -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-linen/90 backdrop-blur-md border-b border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+      
+      <!-- Brand Identity & Minimalist SVG Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-sage flex items-center justify-center shadow-sm group-hover:bg-sage-light transition-colors shrink-0">
+          <!-- Minimalist Spine / Fluid Movement Emblem -->
+          <svg class="w-6 h-6 text-linen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3c-2.5 3-2.5 6 0 9s2.5 6 0 9" />
+            <path d="M7.5 7.5c2.5-1.5 6.5-1.5 9 0" />
+            <path d="M6.5 12c3-1.5 8-1.5 11 0" />
+            <path d="M7.5 16.5c2.5-1.5 6.5-1.5 9 0" />
+          </svg>
+        </div>
+
+        <div>
+          <span class="font-serif text-lg sm:text-xl font-semibold tracking-tight text-charcoal block leading-none">
+            Studio Conexão <span class="text-sage italic font-medium">Pilates</span>
+          </span>
+          <span class="text-[11px] text-muted flex items-center gap-1 mt-1">
+            <i data-lucide="map-pin" class="w-3 h-3 text-terracotta shrink-0"></i>
+            <span class="truncate max-w-[195px] sm:max-w-none">R. Mercedes Stresser, 293 • Bairro Alto</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Navigation & CTA -->
+      <div class="flex items-center gap-6">
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-muted">
+          <a href="#modalidades" class="hover:text-sage transition-colors">Modalidades</a>
+          <a href="#estudio" class="hover:text-sage transition-colors">O Estúdio</a>
+          <a href="#avaliacoes" class="hover:text-sage transition-colors">Avaliações</a>
+          <a href="#horarios" class="hover:text-sage transition-colors">Horários</a>
+        </nav>
+
+        <a href="#agendar" class="inline-flex items-center gap-2 bg-sage hover:bg-sage-light text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-full shadow-sm transition-all active:scale-95">
+          <i data-lucide="calendar-heart" class="w-4 h-4 text-terracotta-tint"></i>
+          <span>Agendar Aula Experimental</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION EDITORIAL E ACOLHEDORA                                -->
+  <!-- ===================================================================== -->
+  <section class="relative overflow-hidden border-b border-stone-200/70">
+    <!-- Subtle Organic Ambient Glow -->
+    <div class="absolute -top-24 right-0 w-[480px] h-[480px] bg-sage-tint/70 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 -left-24 w-[380px] h-[380px] bg-terracotta-tint/80 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
+      
+      <!-- Left Column: Editorial Copy -->
+      <div class="lg:col-span-7 space-y-6">
+        <!-- Top Trust Pill -->
+        <div class="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full bg-sand border border-stone-200/90 text-xs font-semibold text-sage">
+          <span>Bairro Alto • Curitiba</span>
+          <span class="text-stone-400">|</span>
+          <span class="inline-flex items-center gap-1 text-charcoal">
+            <i data-lucide="star" class="w-3.5 h-3.5 text-terracotta fill-terracotta"></i>
+            5.0 no Google
+          </span>
+          <span class="text-stone-400">|</span>
+          <span class="text-terracotta-dark">Aceitamos Wellhub</span>
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-5xl lg:text-[50px] font-semibold tracking-tight text-charcoal leading-[1.15]">
+          Movimento consciente, postura alinhada e <span class="text-sage italic font-normal">cuidado individual</span> em cada aula.
+        </h1>
+
+        <p class="text-muted text-base sm:text-lg max-w-xl leading-relaxed">
+          Atendimento personalizado em turmas reduzidas com a <strong class="text-charcoal font-semibold">Professora Fernanda</strong> na R. Mercedes Stresser. Um espaço tranquilo e acolhedor no Bairro Alto para fortalecer seu corpo, aliviar dores e reconectar mente e respiração.
+        </p>
+
+        <!-- Dual Action Buttons -->
+        <div class="flex flex-wrap items-center gap-3.5 pt-1">
+          <a href="#agendar" class="inline-flex items-center justify-center gap-2 bg-sage hover:bg-sage-light text-white font-semibold px-7 py-4 rounded-full shadow-md shadow-sage/15 transition-all active:scale-95">
+            <i data-lucide="sparkles" class="w-4 h-4 text-terracotta-tint"></i>
+            <span>Agendar Minha 1ª Avaliação</span>
+          </a>
+
+          <a href="https://wa.me/5541995301928?text=Ol%C3%A1%2C%20Professora%20Fernanda!%20Vi%20o%20site%20do%20Studio%20Conex%C3%A3o%20Pilates%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-sand text-charcoal border border-stone-300 font-semibold px-6 py-4 rounded-full transition-all active:scale-95">
+            <i data-lucide="message-circle" class="w-4 h-4 text-sage"></i>
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Subtle Rating Note -->
+        <div class="pt-3 flex items-center gap-3 text-xs text-muted">
+          <div class="flex text-terracotta">
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          </div>
+          <span><strong class="text-charcoal">5.0 estrelas</strong> baseado em 26 avaliações reais de alunos no Google</span>
+        </div>
+      </div>
+
+      <!-- Right Column: Boutique Studio Pillars Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-sand/85 border border-stone-200/90 rounded-[2rem] p-6 sm:p-8 shadow-sm space-y-6">
+          
+          <!-- Minimalist Botanical & Movement Illustration -->
+          <div class="w-full h-44 rounded-2xl bg-linen border border-stone-200/70 flex items-center justify-center relative overflow-hidden">
+            <svg class="w-40 h-40" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="90" cy="90" r="68" fill="#E8EFEA" />
+              <circle cx="90" cy="90" r="50" stroke="#2E4A3E" stroke-width="1.5" stroke-dasharray="4 4" />
+              <!-- Balanced Arch & Breathing Circle -->
+              <path d="M52 118C52 84 68 62 90 62C112 62 128 84 128 118" stroke="#2E4A3E" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M66 118C66 94 76 78 90 78C104 78 114 94 114 118" stroke="#C67B63" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="90" cy="48" r="6" fill="#C67B63" />
+              <line x1="44" y1="118" x2="136" y2="118" stroke="#4A6B5C" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="space-y-4">
+            <p class="text-xs font-bold uppercase tracking-widest text-terracotta-dark">Essência do Estúdio</p>
+
+            <!-- Pillar 1 -->
+            <div class="flex items-start gap-3.5 bg-linen/90 p-3.5 rounded-2xl border border-stone-200/70">
+              <div class="w-9 h-9 rounded-xl bg-sage-tint text-sage flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="user-check" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold text-charcoal">Atendimento Individualizado</h3>
+                <p class="text-xs text-muted mt-0.5 leading-relaxed">Turmas reduzidas com correção postural atenta às necessidades do seu corpo.</p>
+              </div>
+            </div>
+
+            <!-- Pillar 2 -->
+            <div class="flex items-start gap-3.5 bg-linen/90 p-3.5 rounded-2xl border border-stone-200/70">
+              <div class="w-9 h-9 rounded-xl bg-terracotta-tint text-terracotta-dark flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="activity" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold text-charcoal">Aparelhos Completos & Solo</h3>
+                <p class="text-xs text-muted mt-0.5 leading-relaxed">Equipamentos modernos e área dedicada para Mat Pilates e Treino Funcional.</p>
+              </div>
+            </div>
+
+            <!-- Pillar 3 -->
+            <div class="flex items-start gap-3.5 bg-linen/90 p-3.5 rounded-2xl border border-stone-200/70">
+              <div class="w-9 h-9 rounded-xl bg-sage-tint text-sage flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="car" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold text-charcoal">Estacionamento Tranquilo na Rua</h3>
+                <p class="text-xs text-muted mt-0.5 leading-relaxed">Localizado na R. Mercedes Stresser, rua calma e de fácil acesso no Bairro Alto.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. SEÇÃO NOSSAS MODALIDADES                                           -->
+  <!-- ===================================================================== -->
+  <section id="modalidades" class="max-w-6xl mx-auto px-4 py-16 md:py-20 border-b border-stone-200/70">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+      <div class="space-y-2">
+        <span class="text-xs font-bold uppercase tracking-widest text-terracotta-dark">Práticas Personalizadas</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">Nossas Modalidades</h2>
+      </div>
+      <p class="text-sm text-muted max-w-md leading-relaxed">
+        Cada plano de aula é adaptado após sua avaliação inicial. Clique em uma modalidade para selecioná-la no agendamento.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-6">
+      <!-- Card 1: Pilates com Aparelhos -->
+      <article onclick="selectModalityAndScroll('Pilates com Aparelhos')" class="cursor-pointer group bg-white hover:bg-sand/50 border border-stone-200/90 hover:border-sage/50 rounded-3xl p-7 transition-all flex flex-col justify-between space-y-6">
+        <div class="space-y-3.5">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-sage-tint text-sage flex items-center justify-center group-hover:bg-sage group-hover:text-white transition-colors">
+              <i data-lucide="sliders" class="w-5 h-5"></i>
+            </div>
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-sand text-sage">Reformer • Cadillac • Chair • Barrel</span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal group-hover:text-sage transition-colors">Pilates com Aparelhos</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Exercícios completos utilizando molas e resistência assistida nos equipamentos Reformer, Cadillac, Chair e Barrel. Ideal para fortalecimento profundo, reabilitação articular e ganho progressivo de flexibilidade.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold">
+          <span class="text-muted">Força, estabilidade e alongamento</span>
+          <span class="text-sage flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            <span>Experimentar</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </article>
+
+      <!-- Card 2: Mat Pilates (Solo) -->
+      <article onclick="selectModalityAndScroll('Mat Pilates (Solo)')" class="cursor-pointer group bg-white hover:bg-sand/50 border border-stone-200/90 hover:border-sage/50 rounded-3xl p-7 transition-all flex flex-col justify-between space-y-6">
+        <div class="space-y-3.5">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-tint text-terracotta-dark flex items-center justify-center group-hover:bg-terracotta group-hover:text-white transition-colors">
+              <i data-lucide="wind" class="w-5 h-5"></i>
+            </div>
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-terracotta-tint text-terracotta-dark">Core & Respiração</span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal group-hover:text-sage transition-colors">Mat Pilates (Pilates Solo)</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Prática fluida no solo com acessórios (bolas, faixas elásticas, magic circle e rolos), utilizando o peso do próprio corpo para desenvolver controle do centro de força (core), equilíbrio e consciência corporal.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold">
+          <span class="text-muted">Controle postural e fluidez</span>
+          <span class="text-sage flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            <span>Experimentar</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </article>
+
+      <!-- Card 3: Treinamento Funcional -->
+      <article onclick="selectModalityAndScroll('Treino Funcional')" class="cursor-pointer group bg-white hover:bg-sand/50 border border-stone-200/90 hover:border-sage/50 rounded-3xl p-7 transition-all flex flex-col justify-between space-y-6">
+        <div class="space-y-3.5">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-sage-tint text-sage flex items-center justify-center group-hover:bg-sage group-hover:text-white transition-colors">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-sand text-sage">Área Dedicada</span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal group-hover:text-sage transition-colors">Treinamento Funcional</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Espaço integrado e equipado para trabalhar condicionamento físico, resistência muscular, agilidade e mobilidade articular de forma dinâmica, segura e sempre alinhada aos princípios posturais do Pilates.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold">
+          <span class="text-muted">Energia, resistência e mobilidade</span>
+          <span class="text-sage flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            <span>Experimentar</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </article>
+
+      <!-- Card 4: Pilates Clínico & Postural -->
+      <article onclick="selectModalityAndScroll('Quero orientação na avaliação')" class="cursor-pointer group bg-white hover:bg-sand/50 border border-stone-200/90 hover:border-sage/50 rounded-3xl p-7 transition-all flex flex-col justify-between space-y-6">
+        <div class="space-y-3.5">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-tint text-terracotta-dark flex items-center justify-center group-hover:bg-terracotta group-hover:text-white transition-colors">
+              <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+            </div>
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-terracotta-tint text-terracotta-dark">Coluna • Gestantes • 60+</span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal group-hover:text-sage transition-colors">Pilates Clínico & Postural</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Acompanhamento terapêutico voltado ao alívio de dores lombares e cervicais, prevenção de lesões, recuperação pós-lesão e cuidados específicos para gestantes e público sênior.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold">
+          <span class="text-muted">Saúde da coluna e longevidade</span>
+          <span class="text-sage flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            <span>Agendar Avaliação</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. POR QUE ESCOLHER O STUDIO CONEXÃO + DESTAQUE WELLHUB (GYMPASS)     -->
+  <!-- ===================================================================== -->
+  <section id="estudio" class="max-w-6xl mx-auto px-4 py-16 md:py-20 border-b border-stone-200/70 space-y-12">
+    
+    <!-- Methodology & Professora Fernanda -->
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-widest text-terracotta-dark">Metodologia & Cuidado</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal leading-tight">
+          Por que escolher o <span class="text-sage italic font-normal">Studio Conexão Pilates?</span>
+        </h2>
+        <p class="text-sm sm:text-base text-muted leading-relaxed">
+          Aqui você não é apenas mais um número em uma sala cheia. Desde o seu primeiro dia, a <strong class="text-charcoal font-semibold">Professora Fernanda</strong> realiza uma avaliação cuidadosa para entender seu histórico, limitações e objetivos.
+        </p>
+
+        <ul class="space-y-3.5 pt-2">
+          <li class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-sage-tint text-sage flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-sm text-charcoal"><strong class="font-semibold">Aulas dinâmicas e variadas:</strong> nenhum treino é monótono; os exercícios evoluem conforme o seu progresso.</p>
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-sage-tint text-sage flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-sm text-charcoal"><strong class="font-semibold">Correção precisa de postura:</strong> explicações claras sobre respiração e ativação muscular para evitar compensações.</p>
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-sage-tint text-sage flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-sm text-charcoal"><strong class="font-semibold">Ambiente calmo e higienizado:</strong> climatizado, iluminado e pensado para proporcionar bem-estar real.</p>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Wellhub (Gympass) & Plans Highlight Card -->
+      <div class="lg:col-span-6">
+        <div class="bg-sage text-linen rounded-[2rem] p-7 sm:p-9 shadow-lg relative overflow-hidden space-y-6">
+          <div class="absolute -right-12 -bottom-12 w-48 h-48 rounded-full bg-sage-light/40 pointer-events-none"></div>
+
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-terracotta-tint">
+            <i data-lucide="badge-check" class="w-4 h-4"></i>
+            <span>Benefício Corporativo & Planos Flexíveis</span>
+          </div>
+
+          <div class="space-y-3 relative z-10">
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white">
+              Treine com seu benefício <span class="italic text-terracotta-tint">Wellhub (Gympass)</span> ou Planos Particulares
+            </h3>
+            <p class="text-sm text-stone-200 leading-relaxed">
+              Somos parceiros credenciados <strong class="text-white">Wellhub (a partir do plano Silver+)</strong>. Se a sua empresa oferece o benefício, você pode agendar suas sessões de Pilates conosco com total praticidade.
+            </p>
+            <p class="text-sm text-stone-200 leading-relaxed">
+              Não possui Wellhub? Também contamos com <strong class="text-white">planos particulares mensais e trimestrais</strong> (1x, 2x ou 3x na semana) com condições especiais.
+            </p>
+          </div>
+
+          <div class="pt-2 flex flex-wrap items-center gap-3 relative z-10">
+            <button onclick="selectPlanAndScroll('Wellhub (Gympass)')" class="bg-terracotta hover:bg-terracotta-dark text-white font-semibold text-xs sm:text-sm px-5 py-3 rounded-full transition-all shadow-sm">
+              Agendar pelo Wellhub (Silver+)
+            </button>
+            <button onclick="selectPlanAndScroll('Plano Particular')" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-xs sm:text-sm px-5 py-3 rounded-full transition-all">
+              Consultar Planos Particulares
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. O QUE DIZEM NOSSOS ALUNOS (PROVA SOCIAL REAL 5.0 ★)                -->
+  <!-- ===================================================================== -->
+  <section id="avaliacoes" class="max-w-6xl mx-auto px-4 py-16 md:py-20 border-b border-stone-200/70">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+      <div class="space-y-2">
+        <span class="text-xs font-bold uppercase tracking-widest text-sage">Experiências Reais</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">O que dizem nossos alunos</h2>
+      </div>
+      <div class="bg-sand border border-stone-200 px-4 py-2.5 rounded-full inline-flex items-center gap-2.5 self-start sm:self-auto">
+        <div class="flex text-terracotta">
+          <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+        </div>
+        <span class="text-xs font-bold text-charcoal">5.0 ★ • 26 Avaliações no Google</span>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Review 1 -->
+      <article class="bg-white border border-stone-200/90 rounded-3xl p-7 space-y-4 shadow-xs">
+        <div class="flex items-center justify-between">
+          <div class="flex text-terracotta gap-0.5">
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          </div>
+          <span class="text-[11px] text-muted">Google Reviews</span>
+        </div>
+        <p class="text-sm text-charcoal/90 leading-relaxed italic">
+          "A Professora Fernanda é extremamente atenciosa e explica cada movimento com muita clareza. Desde a primeira avaliação senti total confiança e minhas dores nas costas melhoraram muito!"
+        </p>
+        <div class="flex items-center gap-3 pt-3 border-t border-stone-100">
+          <div class="w-9 h-9 rounded-full bg-sage-tint text-sage font-bold text-xs flex items-center justify-center">AC</div>
+          <div>
+            <p class="text-xs font-bold text-charcoal">Amanda Carvalho</p>
+            <p class="text-[11px] text-muted">Aluna • Bairro Alto</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 2 -->
+      <article class="bg-white border border-stone-200/90 rounded-3xl p-7 space-y-4 shadow-xs">
+        <div class="flex items-center justify-between">
+          <div class="flex text-terracotta gap-0.5">
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          </div>
+          <span class="text-[11px] text-muted">Google Reviews</span>
+        </div>
+        <p class="text-sm text-charcoal/90 leading-relaxed italic">
+          "Estúdio super acolhedor, limpo e organizado, com aparelhos ótimos e área de funcional. Faço aulas pelo Wellhub e o atendimento individualizado faz toda a diferença."
+        </p>
+        <div class="flex items-center gap-3 pt-3 border-t border-stone-100">
+          <div class="w-9 h-9 rounded-full bg-terracotta-tint text-terracotta-dark font-bold text-xs flex items-center justify-center">LM</div>
+          <div>
+            <p class="text-xs font-bold text-charcoal">Lucas Mendes</p>
+            <p class="text-[11px] text-muted">Aluno Wellhub • Curitiba</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 3 -->
+      <article class="bg-white border border-stone-200/90 rounded-3xl p-7 space-y-4 shadow-xs">
+        <div class="flex items-center justify-between">
+          <div class="flex text-terracotta gap-0.5">
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracotta"></i>
+          </div>
+          <span class="text-[11px] text-muted">Google Reviews</span>
+        </div>
+        <p class="text-sm text-charcoal/90 leading-relaxed italic">
+          "Ambiente maravilhoso para cuidar do corpo e da mente. Aulas sempre diferentes, atenção total à execução correta e ainda é super tranquilo para estacionar na rua em frente."
+        </p>
+        <div class="flex items-center gap-3 pt-3 border-t border-stone-100">
+          <div class="w-9 h-9 rounded-full bg-sage-tint text-sage font-bold text-xs flex items-center justify-center">JP</div>
+          <div>
+            <p class="text-xs font-bold text-charcoal">Juliana Pereira</p>
+            <p class="text-[11px] text-muted">Aluna • Bairro Alto</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. SEÇÃO INTERATIVA: AGENDE SUA AULA EXPERIMENTAL OU AVALIAÇÃO         -->
+  <!-- ===================================================================== -->
+  <section id="agendar" class="max-w-6xl mx-auto px-4 py-16 md:py-20 border-b border-stone-200/70">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10 space-y-2.5">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-terracotta-tint text-terracotta-dark text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="calendar-heart" class="w-3.5 h-3.5"></i>
+          <span>Agendamento Rápido • Sem Compromisso</span>
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">Agende sua Aula Experimental ou Avaliação</h2>
+        <p class="text-sm text-muted max-w-lg mx-auto">
+          Personalize seu objetivo e horário preferido abaixo. Enviaremos sua solicitação formatada direto para o WhatsApp da Professora Fernanda.
+        </p>
+      </div>
+
+      <div class="bg-white border border-stone-200/90 rounded-[2rem] p-6 sm:p-9 shadow-sm space-y-7">
+        
+        <!-- Step 1: Student Name -->
+        <div class="space-y-2">
+          <label for="student-name" class="flex items-center gap-2 text-sm font-bold text-charcoal">
+            <span class="w-6 h-6 rounded-full bg-sage text-white text-xs font-bold flex items-center justify-center">1</span>
+            <span>Seu Nome Completo *</span>
+          </label>
+          <input 
+            type="text" 
+            id="student-name" 
+            oninput="updateSummary()"
+            placeholder="Como podemos te chamar?" 
+            class="w-full bg-linen border border-stone-300 focus:border-sage rounded-2xl px-4 py-3.5 text-sm text-charcoal placeholder-stone-400 outline-none transition-colors"
+          />
+        </div>
+
+        <!-- Step 2: Objective Pills -->
+        <div class="space-y-2.5">
+          <label class="flex items-center gap-2 text-sm font-bold text-charcoal">
+            <span class="w-6 h-6 rounded-full bg-sage text-white text-xs font-bold flex items-center justify-center">2</span>
+            <span>Qual é o seu principal objetivo?</span>
+          </label>
+          <div class="flex flex-wrap gap-2" id="objective-pills">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Step 3: Modality Selection -->
+        <div class="space-y-2.5">
+          <label class="flex items-center gap-2 text-sm font-bold text-charcoal">
+            <span class="w-6 h-6 rounded-full bg-sage text-white text-xs font-bold flex items-center justify-center">3</span>
+            <span>Modalidade de Interesse</span>
+          </label>
+          <div class="grid sm:grid-cols-2 gap-2.5" id="modality-pills">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Step 4: Plan Type -->
+        <div class="space-y-2.5">
+          <label class="flex items-center gap-2 text-sm font-bold text-charcoal">
+            <span class="w-6 h-6 rounded-full bg-sage text-white text-xs font-bold flex items-center justify-center">4</span>
+            <span>Modalidade de Plano</span>
+          </label>
+          <div class="grid grid-cols-2 gap-3" id="plan-pills">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Step 5: Day & Preferred Shift -->
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="space-y-2">
+            <label for="day-select" class="flex items-center gap-2 text-sm font-bold text-charcoal">
+              <span class="w-6 h-6 rounded-full bg-sage text-white text-xs font-bold flex items-center justify-center">5</span>
+              <span>Dia da Semana Preferido</span>
+            </label>
+            <select id="day-select" onchange="handleDayChange(this.value)" class="w-full bg-linen border border-stone-300 focus:border-sage rounded-2xl px-4 py-3.5 text-sm font-medium text-charcoal outline-none transition-colors">
+              <option value="Segunda-feira (07h às 21h)">Segunda-feira (07h às 21h)</option>
+              <option value="Terça-feira (07h às 22h)">Terça-feira (07h às 22h)</option>
+              <option value="Quarta-feira (07h às 21h)">Quarta-feira (07h às 21h)</option>
+              <option value="Quinta-feira (06h às 22h)">Quinta-feira (06h às 22h)</option>
+              <option value="Sexta-feira (06h às 19h)">Sexta-feira (06h às 19h)</option>
+              <option value="Sábado (09h às 10h)">Sábado (09h às 10h)</option>
+            </select>
+          </div>
+
+          <div class="space-y-2">
+            <label for="shift-select" class="block text-sm font-bold text-charcoal sm:pt-0.5">
+              Turno / Horário Preferido
+            </label>
+            <select id="shift-select" onchange="updateSummary()" class="w-full bg-linen border border-stone-300 focus:border-sage rounded-2xl px-4 py-3.5 text-sm font-medium text-charcoal outline-none transition-colors">
+              <!-- Populated dynamically according to selected day -->
+            </select>
+          </div>
+        </div>
+
+        <!-- Validation Alert (No alert()) -->
+        <div id="form-error" class="hidden bg-red-50 border border-red-200 text-red-700 text-xs font-medium px-4 py-3 rounded-2xl flex items-center gap-2">
+          <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+          <span>Por favor, preencha seu nome acima para continuarmos com o agendamento no WhatsApp.</span>
+        </div>
+
+        <!-- Live Preview & Submit Button -->
+        <div class="bg-sand/80 border border-stone-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Resumo da Sua Solicitação</p>
+            <p id="booking-summary" class="text-xs sm:text-sm font-semibold text-charcoal leading-snug">
+              Pilates com Aparelhos • Plano Particular • Segunda-feira (Manhã)
+            </p>
+          </div>
+
+          <button onclick="submitBookingWhatsApp()" class="w-full sm:w-auto bg-sage hover:bg-sage-light text-white font-semibold text-sm py-3.5 px-6 rounded-full shadow-md shadow-sage/15 flex items-center justify-center gap-2 transition-all active:scale-95 shrink-0">
+            <i data-lucide="send" class="w-4 h-4 text-terracotta-tint"></i>
+            <span>Confirmar Agendamento via WhatsApp</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. LOCALIZAÇÃO, HORÁRIOS COMPLETOS E RODAPÉ                           -->
+  <!-- ===================================================================== -->
+  <footer id="horarios" class="bg-sand/70 text-charcoal">
+    <div class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-12 gap-8">
+      
+      <!-- Brand & Address (5 cols) -->
+      <div class="md:col-span-5 space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-sage flex items-center justify-center text-linen">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <span class="font-serif text-xl font-semibold text-charcoal">
+            Studio Conexão <span class="text-sage italic font-medium">Pilates</span>
+          </span>
+        </div>
+
+        <p class="text-sm text-muted leading-relaxed">
+          Movimento consciente, reabilitação e bem-estar em um ambiente acolhedor no Bairro Alto. Atendimento personalizado com a Professora Fernanda.
+        </p>
+
+        <div class="space-y-2 text-sm text-charcoal pt-1">
+          <p class="flex items-start gap-2">
+            <i data-lucide="map-pin" class="w-4 h-4 text-terracotta shrink-0 mt-1"></i>
+            <span>R. Mercedes Stresser, 293 - Bairro Alto<br>Curitiba - PR, CEP 82820-240</span>
+          </p>
+          <p class="flex items-center gap-2 text-xs text-sage font-semibold">
+            <i data-lucide="car" class="w-4 h-4 text-sage shrink-0"></i>
+            <span>Rua tranquila com fácil estacionamento em frente</span>
+          </p>
+          <p class="flex items-center gap-2">
+            <i data-lucide="phone" class="w-4 h-4 text-terracotta shrink-0"></i>
+            <span>(41) 99530-1928 (WhatsApp Oficial)</span>
+          </p>
+        </div>
+
+        <div class="pt-2 flex flex-wrap gap-2.5">
+          <a href="https://www.instagram.com/studio_conexao_pilates" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-linen border border-stone-300 px-4 py-2 rounded-full text-xs font-semibold text-charcoal transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4 text-terracotta"></i>
+            <span>@studio_conexao_pilates</span>
+          </a>
+          <a href="https://maps.google.com/?q=Studio+Conexão+Pilates+R.+Mercedes+Stresser,+293+-+Bairro+Alto,+Curitiba+-+PR" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-sage-tint hover:bg-sage hover:text-white px-4 py-2 rounded-full text-xs font-semibold text-sage transition-colors">
+            <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+            <span>Ver no Google Maps</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Operating Hours Table (7 cols) -->
+      <div class="md:col-span-7">
+        <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-7 shadow-xs">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-serif text-xl font-semibold text-charcoal">Horários de Funcionamento</h3>
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-sage-tint text-sage">Turmas Reduzidas</span>
+          </div>
+
+          <div class="divide-y divide-stone-100 text-sm">
+            <div class="py-2.5 flex justify-between items-center">
+              <span class="font-medium text-charcoal">Segunda-feira</span>
+              <span class="font-semibold text-sage">07h00 às 21h00</span>
+            </div>
+            <div class="py-2.5 flex justify-between items-center">
+              <span class="font-medium text-charcoal">Terça-feira</span>
+              <span class="font-semibold text-sage">07h00 às 22h00</span>
+            </div>
+            <div class="py-2.5 flex justify-between items-center">
+              <span class="font-medium text-charcoal">Quarta-feira</span>
+              <span class="font-semibold text-sage">07h00 às 21h00</span>
+            </div>
+            <div class="py-2.5 flex justify-between items-center">
+              <span class="font-medium text-charcoal">Quinta-feira</span>
+              <span class="font-semibold text-sage">06h00 às 22h00</span>
+            </div>
+            <div class="py-2.5 flex justify-between items-center">
+              <span class="font-medium text-charcoal">Sexta-feira</span>
+              <span class="font-semibold text-sage">06h00 às 19h00</span>
+            </div>
+            <div class="py-2.5 flex justify-between items-center">
+              <span class="font-medium text-charcoal">Sábado</span>
+              <span class="font-semibold text-terracotta-dark">09h00 às 10h00</span>
+            </div>
+            <div class="py-2.5 flex justify-between items-center text-muted">
+              <span>Domingo</span>
+              <span>Fechado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-stone-200/80 py-4 px-4 text-center text-xs text-muted bg-linen">
+      © 2026 Studio Conexão Pilates • R. Mercedes Stresser, 293 - Bairro Alto, Curitiba - PR.
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- BOTÃO FLUTUANTE DISCRETO DE WHATSAPP                                  -->
+  <!-- ===================================================================== -->
+  <a href="https://wa.me/5541995301928?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20aula%20experimental%20no%20Studio%20Conex%C3%A3o%20Pilates." target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp" class="fixed bottom-5 right-5 z-40 bg-sage hover:bg-sage-light text-white px-4 py-3 rounded-full shadow-lg shadow-sage/25 flex items-center gap-2 transition-all hover:scale-105 active:scale-95">
+    <i data-lucide="message-circle" class="w-5 h-5 text-terracotta-tint"></i>
+    <span class="text-xs font-semibold hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT INTERACTIVE SCHEDULER LOGIC                              -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 1. OPTIONS DATA
+    // -----------------------------------------------------------------------
+    const OBJECTIVES = [
+      'Alívio de Dores / Postura',
+      'Força e Condicionamento',
+      'Flexibilidade e Bem-Estar',
+      'Reabilitação / Gestante'
+    ];
+
+    const MODALITIES = [
+      'Pilates com Aparelhos',
+      'Mat Pilates (Solo)',
+      'Treino Funcional',
+      'Quero orientação na avaliação'
+    ];
+
+    const PLANS = [
+      'Plano Particular',
+      'Wellhub (Gympass)'
+    ];
+
+    // -----------------------------------------------------------------------
+    // 2. STATE
+    // -----------------------------------------------------------------------
+    let selectedObjective = 'Alívio de Dores / Postura';
+    let selectedModality = 'Pilates com Aparelhos';
+    let selectedPlan = 'Plano Particular';
+
+    // -----------------------------------------------------------------------
+    // 3. RENDER INTERACTIVE PILLS
+    // -----------------------------------------------------------------------
+    function renderPills() {
+      // Objectives
+      const objContainer = document.getElementById('objective-pills');
+      objContainer.innerHTML = OBJECTIVES.map(obj => {
+        const active = obj === selectedObjective;
+        return `
+          <button type="button" onclick="selectObjective('${obj}')" class="px-4 py-2.5 rounded-full text-xs font-semibold border transition-all ${
+            active
+              ? 'bg-sage border-sage text-white shadow-xs'
+              : 'bg-linen border-stone-300 text-charcoal hover:border-sage/60'
+          }">
+            ${obj}
+          </button>
+        `;
+      }).join('');
+
+      // Modalities
+      const modContainer = document.getElementById('modality-pills');
+      modContainer.innerHTML = MODALITIES.map(mod => {
+        const active = mod === selectedModality;
+        return `
+          <button type="button" onclick="selectModality('${mod}')" class="px-4 py-3 rounded-2xl text-xs font-semibold border text-left flex items-center justify-between transition-all ${
+            active
+              ? 'bg-sage-tint border-sage text-sage font-bold'
+              : 'bg-linen border-stone-300 text-charcoal hover:border-sage/50'
+          }">
+            <span>${mod}</span>
+            ${active ? '<i data-lucide="check-circle-2" class="w-4 h-4 text-sage shrink-0"></i>' : ''}
+          </button>
+        `;
+      }).join('');
+
+      // Plans
+      const planContainer = document.getElementById('plan-pills');
+      planContainer.innerHTML = PLANS.map(plan => {
+        const active = plan === selectedPlan;
+        return `
+          <button type="button" onclick="selectPlan('${plan}')" class="px-4 py-3 rounded-2xl text-xs font-semibold border text-center transition-all ${
+            active
+              ? 'bg-terracotta-tint border-terracotta text-terracotta-dark font-bold'
+              : 'bg-linen border-stone-300 text-charcoal hover:border-terracotta/50'
+          }">
+            ${plan}
+          </button>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function selectObjective(obj) {
+      selectedObjective = obj;
+      renderPills();
+      updateSummary();
+    }
+
+    function selectModality(mod) {
+      selectedModality = mod;
+      renderPills();
+      updateSummary();
+    }
+
+    function selectPlan(plan) {
+      selectedPlan = plan;
+      renderPills();
+      updateSummary();
+    }
+
+    function selectModalityAndScroll(mod) {
+      selectedModality = mod;
+      renderPills();
+      updateSummary();
+      document.getElementById('agendar').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectPlanAndScroll(plan) {
+      selectedPlan = plan;
+      renderPills();
+      updateSummary();
+      document.getElementById('agendar').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // -----------------------------------------------------------------------
+    // 4. DYNAMIC SHIFT OPTIONS BY DAY OF WEEK
+    // -----------------------------------------------------------------------
+    function handleDayChange(dayValue) {
+      const shiftSelect = document.getElementById('shift-select');
+      let options = [];
+
+      if (dayValue.startsWith('Sábado')) {
+        options = ['Manhã (09h00 às 10h00)'];
+      } else if (dayValue.startsWith('Sexta')) {
+        options = [
+          'Manhã (06h00 às 11h00)',
+          'Tarde (13h00 às 17h00)',
+          'Fim de tarde (17h00 às 19h00)'
+        ];
+      } else if (dayValue.startsWith('Quinta')) {
+        options = [
+          'Manhã cedo (06h00 às 11h00)',
+          'Tarde (13h00 às 18h00)',
+          'Noite (18h00 às 22h00)'
+        ];
+      } else if (dayValue.startsWith('Terça')) {
+        options = [
+          'Manhã (07h00 às 11h00)',
+          'Tarde (13h00 às 18h00)',
+          'Noite (18h00 às 22h00)'
+        ];
+      } else {
+        // Segunda e Quarta
+        options = [
+          'Manhã (07h00 às 11h00)',
+          'Tarde (13h00 às 18h00)',
+          'Noite (18h00 às 21h00)'
+        ];
+      }
+
+      shiftSelect.innerHTML = options.map(opt => `<option value="${opt}">${opt}</option>`).join('');
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const name = document.getElementById('student-name').value.trim();
+      const dayVal = document.getElementById('day-select').value;
+      const shiftVal = document.getElementById('shift-select').value;
+      const summaryEl = document.getElementById('booking-summary');
+
+      const prefix = name ? `${name} • ` : '';
+      summaryEl.textContent = `${prefix}${selectedModality} (${selectedPlan}) • ${dayVal.split(' ')[0]} - ${shiftVal}`;
+    }
+
+    // -----------------------------------------------------------------------
+    // 5. WHATSAPP SUBMISSION
+    // -----------------------------------------------------------------------
+    function submitBookingWhatsApp() {
+      const name = document.getElementById('student-name').value.trim();
+      const errorBox = document.getElementById('form-error');
+
+      if (!name) {
+        errorBox.classList.remove('hidden');
+        document.getElementById('student-name').focus();
+        return;
+      }
+      errorBox.classList.add('hidden');
+
+      const dayVal = document.getElementById('day-select').value;
+      const shiftVal = document.getElementById('shift-select').value;
+
+      const lines = [
+        `🌿 *AGENDAMENTO - STUDIO CONEXÃO PILATES*`,
+        `📍 _Bairro Alto • R. Mercedes Stresser, 293_`,
+        `----------------------------------------`,
+        `👤 *Aluno(a):* ${name}`,
+        `🎯 *Objetivo:* ${selectedObjective}`,
+        `🧘 *Modalidade:* ${selectedModality}`,
+        `💳 *Plano:* ${selectedPlan}`,
+        `📅 *Dia Preferido:* ${dayVal}`,
+        `⏰ *Turno:* ${shiftVal}`,
+        `----------------------------------------`,
+        `Olá, Professora Fernanda! Gostaria de agendar minha aula experimental / avaliação. Aguardo confirmação! 😊`
+      ];
+
+      const fullMessage = lines.join('\n');
+      const studioPhone = '5541995301928';
+      const waUrl = `https://wa.me/${studioPhone}?text=${encodeURIComponent(fullMessage)}`;
+
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderPills();
+      handleDayChange(document.getElementById('day-select').value);
+      updateSummary();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
